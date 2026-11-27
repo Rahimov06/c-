@@ -1,0 +1,17 @@
+C:\Users\HP\Desktop\с#\Task9\bin\Debug\net11.0\Task9.exe
+C:\Users\HP\Desktop\с#\Task9\bin\Debug\net11.0\Task9.deps.json
+C:\Users\HP\Desktop\с#\Task9\bin\Debug\net11.0\Task9.runtimeconfig.json
+C:\Users\HP\Desktop\с#\Task9\bin\Debug\net11.0\Task9.runtimeconfig.dev.json
+C:\Users\HP\Desktop\с#\Task9\bin\Debug\net11.0\Task9.dll
+C:\Users\HP\Desktop\с#\Task9\bin\Debug\net11.0\Task9.pdb
+C:\Users\HP\Desktop\с#\Task9\obj\Debug\net11.0\Task9.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\с#\Task9\obj\Debug\net11.0\Task9.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\с#\Task9\obj\Debug\net11.0\Task9.AssemblyInfo.cs
+C:\Users\HP\Desktop\с#\Task9\obj\Debug\net11.0\Task9.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\с#\Task9\obj\Debug\net11.0\Task9.sourcelink.json
+C:\Users\HP\Desktop\с#\Task9\obj\Debug\net11.0\Task9.dll
+C:\Users\HP\Desktop\с#\Task9\obj\Debug\net11.0\refint\Task9.dll
+C:\Users\HP\Desktop\с#\Task9\obj\Debug\net11.0\Task9.pdb
+C:\Users\HP\Desktop\с#\Task9\obj\Debug\net11.0\Task9.genruntimeconfig.cache
+C:\Users\HP\Desktop\с#\Task9\obj\Debug\net11.0\ref\Task9.dll
+C:\Users\HP\Desktop\с#\Task9\obj\Debug\net11.0\Task9.csproj.Up2Date
